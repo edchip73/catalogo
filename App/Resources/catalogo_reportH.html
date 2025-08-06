@@ -1,0 +1,38 @@
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+
+<table class="table table-bordered" width="100%">
+  <tr bgcolor="#7A9BCB" style="color:white">
+      <td align="center" colspan="13">
+        <img src='https://reweb-amp-static.nyc3.digitaloceanspaces.com/www-revemarmotocenter-com-br/231cb5b2aa750e8d-logo-revemar-amp-direita-secundario.png' width='300px' alt='logo' title='logomarca'>
+      
+      </td>
+  </tr>
+    <tr bgcolor="#C0C3E8">
+        <td align="center">Código</td>
+        <td align="center">Descrição</td>
+        <td align="center">Utilizadores</td>
+        <td align="center">Sistema</td>
+        <td align="center">Categoria</td>
+        <td align="center">Subcategoria</td>
+        <td align="center">Item</td>
+        <td align="center">Nível</td>
+        <td align="center">Prioridade</td>
+        <td align="center">Detalhamento</td>
+       
+    </tr>
+  {% for catalog in catalogo %}
+  <tr>
+      <td align="center"> {{catalog.id}} </td>
+      <td align="center"> {{catalog.descricao}} </td>
+      <td align="center"> {{catalog.utiliza}} </td>
+      <td align="center"> {{catalog.sistema}} </td>
+      <td align="center"> {{catalog.categoria}} </td>
+      <td align="center"> {{catalog.subcategoria}} </td>
+      <td align="center"> {{catalog.item}} </td>
+      <td align="center"> {{catalog.nivel}} </td>
+      <td align="center"> {{catalog.prioridade}} </td>
+      <td align="center"> {{catalog.detalhamento}} </td>
+      
+  </tr>
+  {% endfor %}
+</table>

@@ -1,0 +1,145 @@
+<meta http-equiv="content-type" content="text/html;charset=utf-8" />
+{% for catalog in catalogo %}
+<table class='table1'>
+  <tr class="tr1" bgcolor="#054F77" style="color:white">
+    
+     <td class="td1">Catálogo de Serviços Revemar</td>
+  </tr>
+  </table>
+  
+<table class="table2">
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Código</td>
+<td class="td2"> {{catalog.id}} </td>
+</tr>
+  
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Descrição Sumária</td>
+<td class="td2">{{catalog.descricao}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Utilizadores</td>
+<td class="td2">{{catalog.utiliza}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Sistema</td>
+<td class="td2">{{catalog.sistema}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Categoria</td>
+<td class="td2">{{catalog.categoria}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Subcategoria</td>
+<td class="td2">{{catalog.subcategoria}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Item</td>
+<td class="td2">{{catalog.item}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Nível</td>
+<td class="td2">{{catalog.nivel}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Prioridade</td>
+<td class="td2">{{catalog.prioridade}}</td>
+</tr>
+    
+<tr class="tr2">
+<td class="td2" bgcolor="E8F1F2">Detalhamento da Demanda</td>
+<td class="td2">{{catalog.detalhamento}}</td>
+</tr>
+
+</table>
+<div style='page-break-after: always;'>
+<table class="table3">
+  <tr class="tr3">
+    <th class="th3" bgcolor="#054F77" style="color:white">Elaborado por: Gerente de TI</th>
+    <th class="th3" bgcolor="#054F77" style="color:white">Analisado por: Coordenação de TI</th>
+    <th class="th3" bgcolor="#054F77" style="color:white">Aprovado por: Coordenação de TI</th>
+    </tr>
+    <tr>
+    <td class="td3">Data: ___/___/____</td>
+    <td class="td3">Data: ___/___/____</td>
+    <td class="td3">Data: ___/___/____</td>
+    </tr>
+  
+    
+</table>
+</div>
+<br style='page-break-after: always;'/>
+
+{% endfor %}
+
+<!doctype html>
+<html lang="pt-br">
+<head>
+  
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <style>
+     
+         h2{
+            font-size: 16px;
+            text-align: center;
+          }
+          p{
+              font-size: 14px;
+              text-align: center;
+          }
+          .table1, .tr1, .td1{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: center;
+            font-size:40px;
+            font: bold;
+            
+          }
+          .table1{
+            width: 100%;
+            height: 100px;
+          }
+        
+          .table2, .tr2, .td2{
+            border: 1px solid black;
+            border-collapse: collapse;
+            text-align: left;
+            font-size:22px;
+            margin-bottom: 40px;            
+          }
+          .table2{
+            width: 100%;
+            
+          }
+          .td2{
+            padding: 12px;    
+          }
+          .table3, .tr3, .th3, .td3{
+            border: 1px solid black;
+            border-collapse: collapse;
+            font-size:14px;
+            text-align: left;
+          }
+          .table3{
+            width: 100%;
+            
+          }
+          .th3{
+            padding:10px;
+          }
+          .td3{
+            padding: 10px;
+          }
+
+          
+  </style>
+  </head>
+</html>
